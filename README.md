@@ -68,7 +68,6 @@ me.say_hi()
 
 🎯 Fields of Interest:
   ├─ Artificial Intelligence & Machine Learning
-  ├─ Web Development & Full Stack
   ├─ Data Science & Analytics
   └─ Problem Solving & Innovation
 
